@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # boredom
 
 Boredom Bouachiri-Souli project.
@@ -19,3 +20,6 @@ samples, guidance on mobile development, and a full API reference.
 # Boredom
 Boredom App made By Souli/Bouhmid
 >>>>>>> 42c910fa793f8e714153ec7643b5759d242e1111
+=======
+
+>>>>>>> d6cf928eb085076a475570f071d59b4bea6b1b81
