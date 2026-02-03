@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # boredom
 
 Boredom Bouachiri-Souli project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Boredom
+Boredom App made By Souli/Bouhmid
+>>>>>>> 42c910fa793f8e714153ec7643b5759d242e1111
