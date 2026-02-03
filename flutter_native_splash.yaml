@@ -1,0 +1,19 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  web: false
+
+  background_image: assets/images/background_image.png
+  image: assets/images/app_icon_u12.png
+  android_gravity: center
+  #branding: assets/images/branding.png
+
+  background_image_dark: assets/images/background_image.png
+  image_dark: assets/images/app_icon_u12.png
+  #branding_dark: assets/images/branding.png
+
+  android_12:
+    color: "0B1220"
+    image: assets/images/app_icon_12.png
+    android_gravity: center
+    #branding: assets/images/branding_12.png
